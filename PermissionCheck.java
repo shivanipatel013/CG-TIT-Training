@@ -1,0 +1,28 @@
+public class PermissionCheck {
+    static void checkPermission(int code) {
+
+        if ((code & 1) != 0) {
+            System.out.print("View: Yes | ");
+        } else {
+            System.out.print("View: No | ");
+        }
+
+        if ((code & 2) != 0) {
+            System.out.print("Edit: Yes | ");
+        } else {
+            System.out.print("Edit: No | ");
+        }
+
+        if ((code & 4) != 0) {
+            System.out.print("Delete: Yes");
+        } else {
+            System.out.print("Delete: No");
+        }
+    }
+
+    public static void main(String[] args) {
+        int code = 5;
+        System.out.print("Code " + code + " -> ");
+        checkPermission(code);
+    }
+}
